@@ -1,0 +1,7 @@
+# Development files — not shipped in the npm package
+test/
+.github/
+.vscode/
+.idea/
+*.md.bak
+.DS_Store

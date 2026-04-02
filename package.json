@@ -1,0 +1,56 @@
+{
+  "name": "devcode-sms",
+  "version": "1.0.0",
+  "description": "Official Node.js client for the DevCode SMS API. Send single or bulk SMS messages and check your account balance.",
+  "main": "src/index.js",
+  "types": "types/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./src/index.js",
+      "import": "./src/index.mjs",
+      "types": "./types/index.d.ts"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/devcode-sms.test.js",
+    "lint": "eslint src/ --ext .js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "sms",
+    "devcode",
+    "devcode-sms",
+    "messaging",
+    "notification",
+    "cameroon",
+    "africa",
+    "api",
+    "bulk-sms"
+  ],
+  "author": {
+    "name": "DevCode SMS",
+    "email": "support@devcodesms.com",
+    "url": "https://devcodesms.com"
+  },
+  "license": "BSD-3-Clause",
+  "homepage": "https://devcodesms.com/en/documentation",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devcodesms/devcode-sms-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/devcodesms/devcode-sms-node/issues",
+    "email": "support@devcodesms.com"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "types/",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "dependencies": {}
+}
